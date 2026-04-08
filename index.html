@@ -2,101 +2,75 @@
 <html>
 <head>
 
-  <title>SIP EMI FD Calculator India - Free Finance Calculator</title>
+<title>SIP EMI FD Calculator India | Free Finance Calculator Online</title>
 
-  <meta name="description" content="Free SIP, EMI, FD calculator for India. Calculate investment returns, loan EMI and fixed deposit interest instantly.">
+<meta name="description" content="Free SIP, EMI, FD calculator for India. Calculate investment returns, loan EMI and fixed deposit interest instantly.">
 
-  <meta name="keywords" content="sip calculator india, emi calculator, fd calculator, investment calculator, loan emi india">
+<meta name="keywords" content="sip calculator india, emi calculator, fd calculator, investment calculator, loan emi india">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- ✅ Google Verification -->
-  <meta name="google-site-verification" content="BdU3wmPqMw5K4eVbBigPLo7WR8a60f-SuN" />
+<meta name="google-site-verification" content="BdU3wmPqMw5K4eVbBigPLo7WR8a60f-SuN" />
 
-  <!-- ✅ AdSense (baad me enable hoga) -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXX"
-     crossorigin="anonymous"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXX"
+crossorigin="anonymous"></script>
 
-  <!-- Chart.js -->
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-  <style>
-    body{
-      font-family:sans-serif;
-      margin:0;
-      background:linear-gradient(135deg,#1e3c72,#2a5298);
-      color:#fff;
-      text-align:center;
-      transition:0.3s;
-    }
+<style>
+body{
+font-family:sans-serif;
+margin:0;
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+color:#fff;
+text-align:center;
+}
 
-    .dark{
-      background:#111;
-      color:#fff;
-    }
+h1{padding:20px;}
 
-    h1{padding:20px;}
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
 
-    .toggle{
-      position:fixed;
-      right:20px;
-      top:20px;
-      padding:10px;
-      background:#fff;
-      color:#000;
-      border-radius:10px;
-      cursor:pointer;
-    }
+.box{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+padding:20px;
+border-radius:15px;
+width:300px;
+}
 
-    .container{
-      display:flex;
-      flex-wrap:wrap;
-      justify-content:center;
-      gap:20px;
-      padding:20px;
-    }
+input,select{
+width:90%;
+padding:10px;
+margin:5px;
+border-radius:8px;
+border:none;
+}
 
-    .box{
-      background:rgba(255,255,255,0.1);
-      backdrop-filter:blur(10px);
-      padding:20px;
-      border-radius:15px;
-      width:300px;
-    }
+button{
+padding:10px;
+background:#00c6ff;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
 
-    input,select{
-      width:90%;
-      padding:10px;
-      margin:5px;
-      border-radius:8px;
-      border:none;
-    }
+.ads{
+margin:20px;
+padding:20px;
+background:#222;
+border-radius:10px;
+}
+</style>
 
-    button{
-      padding:10px;
-      background:#00c6ff;
-      border:none;
-      border-radius:8px;
-      cursor:pointer;
-    }
-
-    canvas{
-      max-width:600px;
-      margin:auto;
-    }
-
-    .ads{
-      margin:20px;
-      padding:20px;
-      background:#222;
-      border-radius:10px;
-    }
-  </style>
 </head>
 
 <body>
-
-<div class="toggle" onclick="toggleMode()">🌙</div>
 
 <h1>📊 Finance Calculator Pro</h1>
 
@@ -151,6 +125,43 @@
 💰 Ads will appear here after approval
 </div>
 
+<!-- ✅ SEO CONTENT -->
+<div style="padding:20px; max-width:800px; margin:auto; text-align:left;">
+<h2>Best Finance Calculator India</h2>
+<p>
+Use our free online finance calculator to plan your investments smartly. Calculate SIP returns, EMI payments and FD maturity easily with accurate results. This tool is designed for Indian users.
+</p>
+
+<h2>Features</h2>
+<ul>
+<li>SIP investment calculator</li>
+<li>Loan EMI calculator</li>
+<li>Fixed Deposit calculator</li>
+<li>Bank interest comparison</li>
+</ul>
+
+<h2>Disclaimer</h2>
+<p>
+This tool provides estimated values only. Actual returns may vary depending on financial institutions.
+</p>
+</div>
+
+<!-- ✅ PRIVACY POLICY -->
+<div style="padding:20px; max-width:800px; margin:auto; text-align:left;">
+<h2>Privacy Policy</h2>
+<p>
+We respect your privacy. This website does not collect personal data. Any information entered in calculators stays on your device.
+</p>
+
+<p>
+We may use third-party services like Google AdSense which may use cookies to show relevant ads.
+</p>
+
+<p>
+By using this website, you agree to our privacy policy.
+</p>
+</div>
+
 <script>
 let chart;
 
@@ -200,10 +211,6 @@ function calcBankFD(){
  let A=P*Math.pow(1+r,t);
  bank_result.innerText="₹ "+A.toFixed(0);
  drawChart(A);
-}
-
-function toggleMode(){
- document.body.classList.toggle("dark");
 }
 </script>
 
